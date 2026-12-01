@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(self.webpackChunkgatsby_starter_default)?self.webpackChunkgatsby_starter_default:self.webpackChunkgatsby_starter_default=[]).push([[787],{5085:function(e,a,t){t.r(a);var l=t(6540),r=t(1489),s=t(5588);a.default=({data:e})=>l.createElement(r.A,null,l.createElement("h1",null,"Gallery"),l.createElement("div",{className:"gallery"},e.images.edges.map(e=>l.createElement(s.G,{image:(0,s.c)(e.node),alt:"",style:{display:"inline-block"}})))),t.dn(a.default)}}]);
+//# sourceMappingURL=component---src-pages-gallery-js-2a0fa700108c3335b741.js.map
