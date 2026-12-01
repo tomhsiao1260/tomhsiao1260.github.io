@@ -1,0 +1,19 @@
+.container {
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 150px;
+}
+
+.container h1 {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.container p {
+    color: rgb(124, 124, 133);
+    font-size: 20px;
+}
+
+.container a {
+    font-size: 20px;
+}

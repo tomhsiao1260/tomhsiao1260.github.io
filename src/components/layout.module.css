@@ -44,7 +44,8 @@
   }
   
   .logo {
-    width: 165px;
+    width: max-content;
+    white-space: nowrap;
     font-size: 30px;
     color: #8f8f8f;
     text-transform: uppercase;

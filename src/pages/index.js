@@ -2,15 +2,15 @@ import React from "react"
 
 import Layout from "../components/layout"
 import { graphql } from "gatsby"
-import Img from "gatsby-image"
-import styles from "./index.module.css"
+import { GatsbyImage, getImage, getSrc } from "gatsby-plugin-image"
+import * as styles from "./index.module.css"
 import SEO from '../components/SEO/SEO'
 import FadeIn from "../utils/fade-in";
 
 export default ({ data }) => (
   <Layout>
     <div className={styles.main_h}>
-      <SEO banner={data.file.childImageSharp.fluid.src} />
+      <SEO banner={getSrc(data.file)} />
       <div className={styles.content}>
         <FadeIn
           x={{
@@ -32,7 +32,7 @@ export default ({ data }) => (
         </p>
       </div>
       <div className={styles.image}>
-        <Img fluid={data.file.childImageSharp.fluid}/>
+        <GatsbyImage image={getImage(data.file)} alt="" />
       </div>
     </div>
   </Layout>
@@ -48,9 +48,12 @@ export const query = graphql`
     }
     file(relativePath: {eq: "about.jpg"}) {
       childImageSharp {
-        fluid(maxWidth: 500) {
-          ...GatsbyImageSharpFluid
-        }
+        gatsbyImageData(
+              layout: FULL_WIDTH
+              placeholder: BLURRED
+              breakpoints: [125, 250, 500, 750, 1000, 1500]
+              sizes: "(max-width: 500px) 100vw, 500px"
+            )
       }
     }
   }

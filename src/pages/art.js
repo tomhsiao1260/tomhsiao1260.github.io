@@ -7,7 +7,7 @@ import SEO from '../components/SEO/SEO'
 export default ({ data }) => {
   return(
     <Layout>
-      <SEO title="Artworks by Hsiao Yao" pathname="/art/" />
+      <SEO title="Artworks by Yao Hsiao" pathname="/art/" />
       {data.art.edges.map(({ node }) => (
         <div key={node.id}>
           <Link to={node.fields.slug}>
@@ -25,6 +25,7 @@ export const query = graphql`
   query {
     art: allMarkdownRemark(
       filter: {fileAbsolutePath: {regex: "/art/"}}
+      sort: {fileAbsolutePath: ASC}
     ) {
       edges {
         node {

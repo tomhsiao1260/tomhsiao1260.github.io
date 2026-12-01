@@ -1,7 +1,7 @@
 import React, { Component } from 'react'
 
 import Layout from "../components/layout"
-import styles from "./app.module.css"
+import * as styles from "./app.module.css"
 
 const N0 = ['A09', 'B08', 'C07', 'D06', 'A05', 'B04', 'C03', 'D02', 'A01', 'B09', 'C08'];
 const N1 = ['B08', 'C07', 'D06', 'A05', 'B04', 'C03', 'D02', 'A01', 'B09', 'C08', 'D07'];

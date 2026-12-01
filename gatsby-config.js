@@ -1,19 +1,20 @@
 module.exports = {
   siteMetadata: {
     siteUrl: `https://tomhsiao1260.github.io`, // Domain of your site. No trailing slash!
-    title: `Hsiao Yao`, // Navigation and Site Title
-    titleAlt: `Hsiao Yao`, // Title for JSONLD
-    description: `Website built by Hsiao Yao who is an art lover with physics and engineering background.`,
+    title: `Yao Hsiao`, // Navigation and Site Title
+    titleAlt: `Yao Hsiao`, // Title for JSONLD
+    description: `Website built by Yao Hsiao who is an art lover with physics and engineering background.`,
     banner: `/images/gatsby-icon.png`, // Used for SEO
-    headline: `This is a Hsiao Yao personal website.`, // Headline for schema.org JSONLD
+    headline: `This is a Yao Hsiao personal website.`, // Headline for schema.org JSONLD
     siteLanguage: 'en', // Language Tag on <html> element
     ogLanguage: 'en_US', // Facebook Language
-    author: `Hsiao Yao`, // Author for schemaORGJSONLD
+    author: `Yao Hsiao`, // Author for schemaORGJSONLD
     twitter: ``, // Twitter Username
     facebook: ``, // Facebook Site Name
   },
   plugins: [
     `gatsby-plugin-react-helmet`,
+    `gatsby-plugin-image`,
     `gatsby-transformer-remark`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,

@@ -7,7 +7,7 @@
 
 import React, { Component } from 'react'
 import { StaticQuery, graphql } from "gatsby"
-import styles from "./layout.module.css"
+import * as styles from "./layout.module.css"
 import FadeIn from "../utils/fade-in";
 
 const element = (className) => (
@@ -74,7 +74,7 @@ class Layout extends Component {
           <br></br><br></br><br></br>
           <main>{this.props.children}</main>
           <footer>
-            © {new Date().getFullYear()} Hsiao Yao
+            © {new Date().getFullYear()} Yao Hsiao
           </footer>
         </div>
       </div>
